@@ -1,12 +1,12 @@
 {
-  "updated_at_iso": "2026-11-29T01:35:26",
-  "updated_at_display": "29/11/2026 01:35:26",
-  "data_updated_at_iso": "2026-11-29T01:35:26",
-  "data_updated_at_display": "29/11/2026 01:35:26",
-  "raw_total": 244,
-  "legacy_total": 242,
-  "territory_total": 16,
-  "mapped_on_map": 13,
+  "updated_at_iso": "2026-11-29T01:52:16",
+  "updated_at_display": "29/11/2026 01:52:16",
+  "data_updated_at_iso": "2026-11-29T01:52:16",
+  "data_updated_at_display": "29/11/2026 01:52:16",
+  "raw_total": 236,
+  "legacy_total": 233,
+  "territory_total": 17,
+  "mapped_on_map": 14,
   "mapped_by_sucursal_fallback": 3,
-  "hash": "5b00135f8a3800607a30dca811dfde6613d1db08c6245d5cbbd5eb54c7f907b4"
+  "hash": "ff342068732a108c7aac43f7b39661388ef889bbd90f659dfc046336f6b81d84"
 }
